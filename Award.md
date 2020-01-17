@@ -18,13 +18,15 @@ and four second-level GET resources:
 | [/award/{id}/item](http://tbfy.librairy.linkeddata.es/kg-api/award/ocds-0c46vo-0133-001579-2019_Award_20190103001579_A1/item) | Items of an award to return | [query](https://raw.githubusercontent.com/TBFY/knowledge-graph-API/master/resources/award/item/get.sparql) | id, description, classificationScheme, classification, additionalItemclassificationScheme, additionalItemclassification | none |
 | [/award/{id}/supplier](http://tbfy.librairy.linkeddata.es/kg-api/award/ocds-0c46vo-0133-001579-2019_Award_20190103001579_A1/supplier) | Suppliers of an award to return | [query](https://raw.githubusercontent.com/TBFY/knowledge-graph-API/master/resources/award/supplier/get.sparql) | id.  organisation, legalName, jursidiction, street, postalCode, locality, country, contactName, contactEmail, contactTelephone, contactURL, contactFax | none |
 
+**Filters**
 
-
-
-
-It is possible to filter the resulting list using one parameter:
+It is possible to filter the resulting list by:
+* Title of the award: Adding the parameter ?title=xxx
+* Description of the award: Adding the parameter ?description=xxx
 * Status of the award (pending, active, canceled, unsuccessful): Adding the parameter ?status=xxx
+
+One or more parameters can be used by joining them with the `&` character
 
 Here you are an example of the active awards [GET /award?status=active](https://tbfy.librairy.linkeddata.es/kg-api/award?status=active)
 
-**Filters**
+
