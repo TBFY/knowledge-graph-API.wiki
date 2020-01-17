@@ -27,6 +27,8 @@ It is possible to filter the resulting list by:
 
 One or more parameters can be used by joining them with the `&` character
 
-Here you are an example of the active awards [GET /award?status=active](https://tbfy.librairy.linkeddata.es/kg-api/award?status=active)
+Here you are an example of the active awards 
+
+[GET /award?status=active](https://tbfy.librairy.linkeddata.es/kg-api/award?status=active)
 
 
