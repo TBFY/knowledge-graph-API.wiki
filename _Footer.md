@@ -1,0 +1,1 @@
+<p align="center"><img width=40% src="https://github.com/TBFY/knowledge-graph-API/blob/master/logo.png"></p>
