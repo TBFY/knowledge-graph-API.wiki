@@ -1,1 +1,1 @@
-Organisation
+Documentation about organisations will be available soon. We apologise for this inconvenience.
