@@ -4,10 +4,10 @@ The TheyBuyForYou API is built to allow you to obtain public procurement data fr
 
 The API is organised around REST. All API calls should be made to the http://tbfy.librairy.linkeddata.es/kg-api/ base domain. A JSON file will be returned in all responses from the API. The API allows you 25 different calls organised in 5 main groups:
 
-* [Contracts](https://github.com/TBFY/knowledge-graph-API/wiki/Contract)
-* [Organisations](https://github.com/TBFY/knowledge-graph-API/wiki/Organisation)
 * [Awards](https://github.com/TBFY/knowledge-graph-API/wiki/Award)
+* [Contracts](https://github.com/TBFY/knowledge-graph-API/wiki/Contract)
 * [Contracting processes](https://github.com/TBFY/knowledge-graph-API/wiki/ContractingProcess)
+* [Organisations](https://github.com/TBFY/knowledge-graph-API/wiki/Organisation)
 * [Tenders](https://github.com/TBFY/knowledge-graph-API/wiki/Tender)
 
 **Paginated Query**
