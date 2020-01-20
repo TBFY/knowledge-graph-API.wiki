@@ -40,7 +40,5 @@ Example:
 We need to obtain the list of tenders that contain the word "cluster": [GET /tender?title=cluster](https://tbfy.librairy.linkeddata.es/kg-api/tender?title=cluster)
 
 
-The API returns a JSON file for each resource implemented. 
-
 
 
