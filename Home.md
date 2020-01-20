@@ -26,6 +26,7 @@ The API allows filtering in some fields of the resources that return lists such 
 Example: 
    
 We need to obtain the list of tenders that contain the word "cluster": 
+
 [GET /tender?title=cluster](https://tbfy.librairy.linkeddata.es/kg-api/tender?title=cluster)
 
 
