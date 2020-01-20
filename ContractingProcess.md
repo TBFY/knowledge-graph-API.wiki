@@ -20,15 +20,7 @@ and four second-level GET resources:
 
 **Filters**
 
-It is possible to filter the resulting list by:
-* Title of the contracting process: Adding the parameter ?title=xxx
-* Description of the contracting process: Adding the parameter ?description=xxx
-* Status of the contracting process (pending, active, canceled, unsuccessful): Adding the parameter ?status=xxx
+So far, no first-level filters have been built for this resource. 
 
-One or more parameters can be used by joining them with the `&` character
-
-Here you are an example of the active awards 
-
-[GET /award?status=active](https://tbfy.librairy.linkeddata.es/kg-api/award?status=active)
 
 
