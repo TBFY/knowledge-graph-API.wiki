@@ -13,7 +13,7 @@ It is composed of six GET resources:
 | [/contract/{id}/document](http://tbfy.librairy.linkeddata.es/kg-api/contract/ocds-0c46vo-0001-5c5b0cd0-1770-4709-813a-3f8eaa080a5b_c5d8150f-73d5-4905-b29b-23f428beaabd/document) | Documents of a contract to return | [query](https://raw.githubusercontent.com/TBFY/knowledge-graph-API/master/resources/contract/document/get.sparql) | id, type, language, url | 
 | [/contract/{id}/item](http://tbfy.librairy.linkeddata.es/kg-api/contract/ocds-0c46vo-0001-5c5b0cd0-1770-4709-813a-3f8eaa080a5b_c5d8150f-73d5-4905-b29b-23f428beaabd/item) | Items of a contract to return | [query](https://raw.githubusercontent.com/TBFY/knowledge-graph-API/master/resources/contract/item/get.sparql) | id, description, classificationScheme, classification, additionalItemclassificationScheme, additionalItemclassification | 
 
-*Fields in italic can be filtered
+*Fields in bold and italic can be filtered
 
 
 **Filters**
