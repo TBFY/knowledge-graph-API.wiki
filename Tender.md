@@ -6,13 +6,13 @@ It is composed of five GET resources:
 
 | Resource | Description | SPARQL query | Fields to be shown | 
 | -- | -- | -- | -- | 
-| [/tender](http://tbfy.librairy.linkeddata.es/kg-api/tender) | Gets a list of tenders | [query](https://raw.githubusercontent.com/TBFY/knowledge-graph-API/master/resources/tender/get.sparql) | id, _title_, _description_, _status_ | 
+| [/tender](http://tbfy.librairy.linkeddata.es/kg-api/tender) | Gets a list of tenders | [query](https://raw.githubusercontent.com/TBFY/knowledge-graph-API/master/resources/tender/get.sparql) | id, **_title_**, **_description_**, **_status_** | 
 | [/tender/{id}](http://tbfy.librairy.linkeddata.es/kg-api/tender/ocds-0c46vo-0001-02f25542-7be1-42f8-a670-873fe39f2cd7_ocds-b5fd17-63bc3042-75be-4082-8cae-6d9a9eb23b70-cf-0001300d1r000001nvobeai1) | Finds a tender by ID | [query](https://raw.githubusercontent.com/TBFY/knowledge-graph-API/master/resources/tender/getById.sparql) | id, title, description, status, numberOfTenderers, procurementMethod, procurementMethodDetails, awardCriteria, awardCriteriaDetails, submissionMethod, submissionMethodDetails, enquiry, eligibilityCriteria, tenderPeriodStartDate, tenderPeriodEndDate, awardPeriodStartDate, awardPeriodEndDate, minEstimatedValueAmount, maxEstimatedValueAmount, minEstimatedValueCurrency, maxEstimatedValueCurrency, milestoneTitle, milestoneDescription, milestoneDueDate, milestoneDocumentId, milestoneDocumentType, milestoneDocumentLanguage, milestoneDocumentURL | 
 | [/tender/{id}/contractingProcess](http://tbfy.librairy.linkeddata.es/kg-api/tender/ocds-0c46vo-0001-02f25542-7be1-42f8-a670-873fe39f2cd7_ocds-b5fd17-63bc3042-75be-4082-8cae-6d9a9eb23b70-cf-0001300d1r000001nvobeai1/contractingProcess) | Contracting processes of a tender to return | [query](https://raw.githubusercontent.com/TBFY/knowledge-graph-API/master/resources/tender/contractingProcess/get.sparql) | id | 
 | [/tender/{id}/document](http://tbfy.librairy.linkeddata.es/kg-api/tender/ocds-0c46vo-0001-02f25542-7be1-42f8-a670-873fe39f2cd7_ocds-b5fd17-63bc3042-75be-4082-8cae-6d9a9eb23b70-cf-0001300d1r000001nvobeai1/document) | Documents of a tender to return | [query](https://raw.githubusercontent.com/TBFY/knowledge-graph-API/master/resources/tender/document/get.sparql) | id, type, language, url | 
 | [/tender/{id}/item](http://tbfy.librairy.linkeddata.es/kg-api/tender/ocds-0c46vo-0001-02f25542-7be1-42f8-a670-873fe39f2cd7_ocds-b5fd17-63bc3042-75be-4082-8cae-6d9a9eb23b70-cf-0001300d1r000001nvobeai1/item) | Items of a tender to return | [query](https://raw.githubusercontent.com/TBFY/knowledge-graph-API/master/resources/tender/item/get.sparql) | id, description, classificationScheme, classification, additionalItemclassificationScheme, additionalItemclassification | 
 
-*Fields in italic can be filtered
+*Fields in bold and italic can be filtered
 
 
 **Filters**
