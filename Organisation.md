@@ -30,3 +30,5 @@ From the knowledge graph a complete list, or the information of a particular org
       </tr>
    </tbody>
 </table>
+
+Click here to find an [example of use](http://tbfy.librairy.linkeddata.es/kg-api/organisation).
