@@ -20,7 +20,7 @@ From the knowledge graph a complete list, or the information of a particular org
                "jurisdiction": xsd:string<br>
             }<br>
          </td>
-         <td rowspan=4>
+         <td>
             <ul>
                <li><b>“id”</b> stands for identifier for the organisation.</li>
                <li><b>“legalName”</b> stands for the legally name registered of the organisation.</li>
