@@ -7,7 +7,7 @@ From the knowledge graph a complete list, or the information of a particular org
 <table>
    <thead>
       <tr bgcolor>
-         <th>MODEL SCHEME</th>
+         <th width=40%>MODEL SCHEME</th>
             <th>FIELDS</th>
         </tr>
    </thead>
