@@ -4,7 +4,29 @@ From the knowledge graph a complete list, or the information of a particular org
 
 **GET /organisation:** This returns the list of all the organisations included in the knowledge graph. The list is displayed in JSON format and consists of the following model schema:
 
-| MODEL SCHEME | FIELDS | 
-| -- | -- | 
-| 12 | * **“id”** stands for identifier for the organisation. |
-
+<table>
+   <thead>
+      <tr bgcolor>
+         <th>MODEL SCHEME</th>
+            <th>FIELDS</th>
+        </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td>
+            {<br>
+               "id": xsd:string,<br>
+               "legalName": xsd:string,<br>
+               "jurisdiction": xsd:string<br>
+            }<br>
+         </td>
+         <td rowspan=4>
+            <ul>
+               <li><b>“id”</b> stands for identifier for the organisation.</li>
+               <li><b>“legalName”</b> stands for the legally name registered of the organisation.</li>
+               <li><b>“jurisdiction”</b> stands for the jurisdiction which the organisation belongs to.</li>
+            </ul>
+         </td>
+      </tr>
+   </tbody>
+</table>
