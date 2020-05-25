@@ -6,7 +6,7 @@ From the knowledge graph a complete list, or the information of a particular org
 
 <table>
    <thead>
-      <tr bgcolor>
+      <tr bgcolor=blue>
          <th width=40%>MODEL SCHEME</th>
             <th>FIELDS</th>
         </tr>
@@ -144,7 +144,7 @@ Example of use: [http://tbfy.librairy.linkeddata.es/kg-api/organisation/gb-02183
             <ul>
                <li><b>“id”</b> stands for the identifier or the contracting process. It must be unique and must not change within the Open Contracting Process it is part. It also corresponds to the ocid.</li>
             </ul>
-               <li><b>"releasePublishedDate"</b> stands for the date of the publication of the last release.</li>
+               <li><b>"_creationDate"</b> stands for the creation date of the triple.</li>
          </td>
       </tr>
    </tbody>
