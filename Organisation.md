@@ -87,3 +87,67 @@ Example of use: [http://tbfy.librairy.linkeddata.es/kg-api/organisation](http://
 </table>
 
 Example of use: [http://tbfy.librairy.linkeddata.es/kg-api/organisation/gb-02183240](http://tbfy.librairy.linkeddata.es/kg-api/organisation/gb-02183240)
+
+**GET /organisation/{id}/award:** This returns the list of awards that can be attached related to a specific organisation included in the knowledge graph. The list is displayed in JSON format and consists of the following model schema:
+
+<table>
+   <thead>
+      <tr bgcolor>
+         <th width=40%>MODEL SCHEME</th>
+            <th>FIELDS</th>
+        </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td>
+            {<br>
+  "id": xsd:string,<br>
+  “title”: xsd:string,<br>
+  “description”: xsd:string,<br>
+  “date”: xsd:dateTime,<br>
+  “status”: xsd:string<br>
+            }
+         </td>
+         <td>
+            <ul>
+               <li><b>“id”</b> stands for the identifier of the award. It must be unique and must not change within the Open Contracting Process.</li>
+               <li><b>“title”</b> stands for the title of the award.</li>
+               <li><b>“description”</b> stands for the description of the award.</li>
+               <li><b>“date”</b> stands for the date of the contract award. This is usually the date on which a decision to award was made.</li>
+               <li><b>“status”</b> stands for the current status award from the closed awardStatus code list.</li>
+            </ul>
+         </td>
+      </tr>
+   </tbody>
+</table>
+
+Example of use: [http://tbfy.librairy.linkeddata.es/kg-api/organisation/gb-02183240/award](https://tbfy.librairy.linkeddata.es/kg-api/organisation/gb-02183240/award)
+
+**GET /organisation/{id}/contractingProcess:** This returns the list of contracting processes that can be attached related to a specific organisation included in the knowledge graph. The list is displayed in JSON format and consists of the following model schema:
+
+<table>
+   <thead>
+      <tr bgcolor>
+         <th width=40%>MODEL SCHEME</th>
+            <th>FIELDS</th>
+        </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td>
+            {<br>
+  "id": xsd:string,<br>
+  “releasePublishedDate”: xsd:dateTime<br>
+            }
+         </td>
+         <td>
+            <ul>
+               <li><b>“id”</b> stands for the identifier or the contracting process. It must be unique and must not change within the Open Contracting Process it is part. It also corresponds to the ocid.</li>
+            </ul>
+               <li><b>"releasePublishedDate"</b> stands for the date of the publication of the last release.</li>
+         </td>
+      </tr>
+   </tbody>
+</table>
+
+Example of use: [http://tbfy.librairy.linkeddata.es/kg-api/organisation/gb-02183240/contractingProcess](https://tbfy.librairy.linkeddata.es/kg-api/organisation/gb-02183240/contractingProcess)
