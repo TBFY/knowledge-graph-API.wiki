@@ -31,7 +31,7 @@ From the knowledge graph a complete list, or the information of a particular org
    </tbody>
 </table>
 
-Example of use: [http://http://data.tbfy.eu/kg-api/organisation](http://http://data.tbfy.eu/kg-api/organisation)
+Example of use: [http://data.tbfy.eu/kg-api/organisation](http://data.tbfy.eu/kg-api/organisation)
 
 **GET /organisation/{id}:** This returns the whole information included in the knowledge graph of a specific organisation. The list is displayed in JSON format and consists of the following model schema:
 
@@ -86,7 +86,7 @@ Example of use: [http://http://data.tbfy.eu/kg-api/organisation](http://http://d
    </tbody>
 </table>
 
-Example of use: [http://http://data.tbfy.eu/kg-api/organisation/gb-02183240](http://http://data.tbfy.eu/kg-api/organisation/gb-02183240)
+Example of use: [http://data.tbfy.eu/kg-api/organisation/gb-02183240](http://data.tbfy.eu/kg-api/organisation/gb-02183240)
 
 **GET /organisation/{id}/award:** This returns the list of awards that can be attached related to a specific organisation included in the knowledge graph. The list is displayed in JSON format and consists of the following model schema:
 
@@ -121,7 +121,7 @@ Example of use: [http://http://data.tbfy.eu/kg-api/organisation/gb-02183240](htt
    </tbody>
 </table>
 
-Example of use: [http://http://data.tbfy.eu/kg-api/organisation/gb-02183240/award](https://http://data.tbfy.eu/kg-api/organisation/gb-02183240/award)
+Example of use: [http://data.tbfy.eu/kg-api/organisation/gb-02183240/award](http://data.tbfy.eu/kg-api/organisation/gb-02183240/award)
 
 **GET /organisation/{id}/contractingProcess:** This returns the list of contracting processes that can be attached related to a specific organisation included in the knowledge graph. The list is displayed in JSON format and consists of the following model schema:
 
@@ -150,4 +150,4 @@ Example of use: [http://http://data.tbfy.eu/kg-api/organisation/gb-02183240/awar
    </tbody>
 </table>
 
-Example of use: [http://http://data.tbfy.eu/kg-api/organisation/gb-02183240/contractingProcess](https://http://data.tbfy.eu/kg-api/organisation/gb-02183240/contractingProcess)
+Example of use: [http://data.tbfy.eu/kg-api/organisation/gb-02183240/contractingProcess](http://data.tbfy.eu/kg-api/organisation/gb-02183240/contractingProcess)
