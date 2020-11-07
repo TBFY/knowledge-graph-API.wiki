@@ -1,32 +1,46 @@
-***
+An award is the final part of a contracting process and is the formal decision and approval to establish a contract.
 
-This resource will show all the information related to awards. All the examples have been generated with the award id "ocds-0c46vo-0001-5c5b0cd0-1770-4709-813a-3f8eaa080a5b_c5d8150f-73d5-4905-b29b-23f428beaabd" but you can use any of those shown in the first service by replacing the example identifier with one of your choices.
+From the knowledge graph a complete list, or the information of a particular award, can be obtained, including the list of amendments, documents, items or suppliers of this award. These are the six resources that have been implemented to fulfil these requirements:
 
-It is composed of six GET resources:
+**GET /award:** This returns the list of all the awards included in the knowledge graph. The list is displayed in JSON format and consists of the following model schema:
 
-| Resource | Description | SPARQL query | Fields to be shown | 
-| -- | -- | -- | -- | 
-| [/award](http://tbfy.librairy.linkeddata.es/kg-api/award) | Gets a list of awards | [query](https://raw.githubusercontent.com/TBFY/knowledge-graph-API/master/resources/award/get.sparql) | **_title_**, **_description_**, date, **_status_** | 
-| [/award/{id}](http://tbfy.librairy.linkeddata.es/kg-api/award/ocds-0c46vo-0001-5c5b0cd0-1770-4709-813a-3f8eaa080a5b_c5d8150f-73d5-4905-b29b-23f428beaabd) | Finds an award by ID | [query](https://raw.githubusercontent.com/TBFY/knowledge-graph-API/master/resources/award/getById.sparql) | title, description, date, status, contractPeriodStartDate, contractPeriodEndDate, awardValue, awardCurrency, tenderId | 
-| [/award/{id}/amendment](http://tbfy.librairy.linkeddata.es/kg-api/award/ocds-0c46vo-0001-5c5b0cd0-1770-4709-813a-3f8eaa080a5b_c5d8150f-73d5-4905-b29b-23f428beaabd/amendment) | Amendments of an award to return | [query](https://raw.githubusercontent.com/TBFY/knowledge-graph-API/master/resources/award/amendment/get.sparql) | id, description, date | 
-| [/award/{id}/document](http://tbfy.librairy.linkeddata.es/kg-api/award/ocds-0c46vo-0001-5c5b0cd0-1770-4709-813a-3f8eaa080a5b_c5d8150f-73d5-4905-b29b-23f428beaabd/document) | Documents of an award to return | [query](https://raw.githubusercontent.com/TBFY/knowledge-graph-API/master/resources/award/document/get.sparql) | id, type, language, url | 
-| [/award/{id}/item](http://tbfy.librairy.linkeddata.es/kg-api/award/ocds-0c46vo-0001-5c5b0cd0-1770-4709-813a-3f8eaa080a5b_c5d8150f-73d5-4905-b29b-23f428beaabd/item) | Items of an award to return | [query](https://raw.githubusercontent.com/TBFY/knowledge-graph-API/master/resources/award/item/get.sparql) | id, description, classificationScheme, classification, additionalItemclassificationScheme, additionalItemclassification | 
-| [/award/{id}/supplier](http://tbfy.librairy.linkeddata.es/kg-api/award/ocds-0c46vo-0001-5c5b0cd0-1770-4709-813a-3f8eaa080a5b_c5d8150f-73d5-4905-b29b-23f428beaabd/supplier) | Suppliers of an award to return | [query](https://raw.githubusercontent.com/TBFY/knowledge-graph-API/master/resources/award/supplier/get.sparql) | id,  organisation, legalName, jursidiction, street, postalCode, locality, country, contactName, contactEmail, contactTelephone, contactURL, contactFax | 
+<table>
+   <thead>
+      <tr bgcolor=blue>
+         <th width=40%>MODEL SCHEME</th>
+            <th>FIELDS</th>
+        </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td>
+            {<br>
+               "id": xsd:string,<br>
+               "title": xsd:string,<br>
+               "description": xsd:string<br>
+               "date": xsd:dateTime,<br>
+               "status": xsd:string<br>
+            }<br>
+         </td>
+         <td>
+            <ul>
+               <li><b>“id”</b> stands for the identifier of the award. It must be unique and must not change within the Open Contracting Process.</li>
+               <li><b>“title”</b> stands for the title of the award.</li>
+               <li><b>“description”</b> stands for the description of the award.</li>
+               <li><b>“date”</b> stands for the date of the contract award. This is usually the date on which a decision to award was made.</li>
+               <li><b>“status”</b> stands for the current status award from the closed awardStatus code list.</li>
+            </ul>
+         </td>
+      </tr>
+   </tbody>
+</table>
 
-*Fields in bold and italic can be filtered
+Example of use: [http://data.tbfy.eu/kg-api/organisation](http://data.tbfy.eu/kg-api/award)
 
 
-**Filters**
 
-It is possible to filter the resulting list by:
-* Title of the award: Adding the parameter ?title=xxx
-* Description of the award: Adding the parameter ?description=xxx
-* Status of the award (pending, active, canceled, unsuccessful): Adding the parameter ?status=xxx
 
-One or more parameters can be used by joining them with the `&` character
 
-Here you are an example of the active awards 
 
-[GET /award?status=active](https://tbfy.librairy.linkeddata.es/kg-api/award?status=active)
 
 
