@@ -89,7 +89,7 @@ Example of use: [http://data.tbfy.eu/kg-api/award](http://data.tbfy.eu/kg-api/aw
 
 Example of use: [http://data.tbfy.eu/kg-api/organisation/gb-02183240](http://data.tbfy.eu/kg-api/organisation/gb-02183240)
 
-
+Filtering:
 
 
 
